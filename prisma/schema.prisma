@@ -1,0 +1,32 @@
+// Esquema de la base de datos del tracker.
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Estado {
+  POR_POSTULAR
+  POSTULADA
+  ENTREVISTA
+  OFERTA
+  RECHAZADA
+}
+
+model Postulacion {
+  id        String   @id @default(cuid())
+  empresa   String
+  puesto    String
+  link      String?
+  estado    Estado   @default(POSTULADA)
+  notas     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([estado])
+}
