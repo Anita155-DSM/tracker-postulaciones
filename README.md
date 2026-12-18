@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tracker de postulaciones
 
-## Getting Started
+[English below](#job-application-tracker)
 
-First, run the development server:
+App web para registrar postulaciones laborales y seguir en qué estado está cada una: por postular, postulada, entrevista, oferta o rechazada.
+
+## Tecnologías
+
+Next.js 16 (App Router, server actions), TypeScript, Prisma 7, PostgreSQL, Tailwind CSS 4, Zod y Vitest. GitHub Actions corre lint, tipos, tests y build en cada PR.
+
+## Cómo correrlo
+
+Necesitás Node 22 y una base PostgreSQL.
 
 ```bash
+npm install
+cp .env.example .env   # completá DATABASE_URL
+npm run db:migrate
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrí http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tests
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm test
+```
 
-## Learn More
+## Qué aprendí
 
-To learn more about Next.js, take a look at the following resources:
+_(Se completa al terminar el proyecto.)_
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Job application tracker
 
-## Deploy on Vercel
+Web app to log job applications and track the status of each one: to apply, applied, interview, offer or rejected.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16 (App Router, server actions), TypeScript, Prisma 7, PostgreSQL, Tailwind CSS 4, Zod and Vitest. GitHub Actions runs lint, type checks, tests and build on every PR.
+
+## Running it
+
+You need Node 22 and a PostgreSQL database.
+
+```bash
+npm install
+cp .env.example .env   # fill in DATABASE_URL
+npm run db:migrate
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Tests
+
+```bash
+npm test
+```
